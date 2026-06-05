@@ -1,0 +1,3049 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>KEV Sentinel AI Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #1f2937; }
+    h1 { margin-bottom: 0; }
+    .subtitle { color: #4b5563; margin-top: 6px; }
+    .cards { display: flex; gap: 16px; margin: 24px 0; flex-wrap: wrap; }
+    .card { border: 1px solid #d1d5db; border-radius: 10px; padding: 16px; min-width: 150px; background: #f9fafb; }
+    .number { font-size: 32px; font-weight: bold; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px; vertical-align: top; }
+    th { background: #111827; color: white; text-align: left; }
+    .safe { margin-top: 24px; padding: 12px; background: #ecfdf5; border: 1px solid #10b981; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>KEV Sentinel AI Report</h1>
+  <p class="subtitle">CISA KEV Vulnerability Triage & Remediation Agent</p>
+
+  <div class="cards">
+    <div class="card"><div class="number">231</div><div>Total Findings</div></div>
+    <div class="card"><div class="number">0</div><div>KEV Matches</div></div>
+    <div class="card"><div class="number">0</div><div>Critical</div></div>
+    <div class="card"><div class="number">0</div><div>High</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Risk</th><th>Score</th><th>KEV</th><th>CVE</th><th>Package</th><th>Installed</th><th>Fixed</th><th>Scanner</th><th>Due</th><th>Recommendation</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td>Medium</td>
+          <td>40</td>
+          <td>No</td>
+          <td>CVE-2026-42496</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-42496 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Medium.</td>
+        </tr>
+        
+        <tr>
+          <td>Medium</td>
+          <td>40</td>
+          <td>No</td>
+          <td>CVE-2026-8376</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-8376 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Medium.</td>
+        </tr>
+        
+        <tr>
+          <td>Medium</td>
+          <td>37</td>
+          <td>No</td>
+          <td>CVE-2026-7598</td>
+          <td>libssh2-1t64</td>
+          <td>1.11.1-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-7598 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libssh2-1t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Medium.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>30</td>
+          <td>No</td>
+          <td>CVE-2019-1010022</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010022 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>30</td>
+          <td>No</td>
+          <td>CVE-2019-1010022</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010022 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-5773</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5773 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-6276</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6276 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-5773</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5773 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-6276</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6276 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-33164</td>
+          <td>libde265-0</td>
+          <td>1.0.15-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-33164 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libde265-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-25210</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-25210 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-45186</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-45186 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32740</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32740 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32741</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32741 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32882</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32882 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-41071</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41071 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32740</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32740 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32741</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32741 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32882</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32882 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-41071</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41071 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32740</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32740 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32741</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32741 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-32882</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32882 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-41071</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41071 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2025-69720</td>
+          <td>libtinfo6</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-69720 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtinfo6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-6732</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6732 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2025-69720</td>
+          <td>ncurses-base</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-69720 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for ncurses-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2025-69720</td>
+          <td>ncurses-bin</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-69720 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for ncurses-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-42497</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-42497 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-48962</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-48962 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>29</td>
+          <td>No</td>
+          <td>CVE-2026-9538</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-9538 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>25</td>
+          <td>No</td>
+          <td>CVE-2026-3805</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3805 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>25</td>
+          <td>No</td>
+          <td>CVE-2026-3805</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3805 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>23</td>
+          <td>No</td>
+          <td>CVE-2025-59375</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-59375 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>23</td>
+          <td>No</td>
+          <td>CVE-2025-68431</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-68431 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>23</td>
+          <td>No</td>
+          <td>CVE-2025-68431</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-68431 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>23</td>
+          <td>No</td>
+          <td>CVE-2025-68431</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-68431 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-20796</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-20796 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2019-1010023</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010023 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2019-9192</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-9192 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-20796</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-20796 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2019-1010023</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010023 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2019-9192</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-9192 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-6829</td>
+          <td>libgcrypt20</td>
+          <td>1.11.0-7</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-6829 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgcrypt20; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-5709</td>
+          <td>libgssapi-krb5-2</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-5709 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgssapi-krb5-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-5709</td>
+          <td>libk5crypto3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-5709 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libk5crypto3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-5709</td>
+          <td>libkrb5-3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-5709 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5-3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2018-5709</td>
+          <td>libkrb5support0</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-5709 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5support0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2015-3276</td>
+          <td>libldap2</td>
+          <td>2.6.10+dfsg-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2015-3276 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libldap2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2017-17740</td>
+          <td>libldap2</td>
+          <td>2.6.10+dfsg-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2017-17740 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libldap2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2025-70873</td>
+          <td>libsqlite3-0</td>
+          <td>3.46.1-7+deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-70873 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsqlite3-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2017-16232</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2017-16232 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2025-61144</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-61144 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2025-8176</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-8176 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2025-8177</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-8177 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>22</td>
+          <td>No</td>
+          <td>CVE-2005-2541</td>
+          <td>tar</td>
+          <td>1.35+dfsg-3.1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2005-2541 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for tar; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>bsdutils</td>
+          <td>1:2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for bsdutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>bsdutils</td>
+          <td>1:2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for bsdutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-1965</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-1965 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3783</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3783 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3784</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3784 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-4873</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-4873 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5545</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5545 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6253</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6253 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6429</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6429 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-7168</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-7168 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>libblkid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libblkid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>libblkid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libblkid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5435</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5435 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5450</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5450 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5928</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5928 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6238</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6238 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5435</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5435 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5450</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5450 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5928</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5928 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6238</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6238 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-1965</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-1965 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3783</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3783 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3784</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3784 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-4873</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-4873 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5545</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5545 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6253</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6253 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-6429</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-6429 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-7168</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-7168 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-33165</td>
+          <td>libde265-0</td>
+          <td>1.0.15-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-33165 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libde265-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2025-66382</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-66382 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32776</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32776 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32777</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32777 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32778</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32778 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-50219</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-50219 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-41989</td>
+          <td>libgcrypt20</td>
+          <td>1.11.0-7</td>
+          <td>1.11.0-7+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41989 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libgcrypt20 from 1.11.0-7 to fixed version 1.11.0-7+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40355</td>
+          <td>libgssapi-krb5-2</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40355 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libgssapi-krb5-2 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40356</td>
+          <td>libgssapi-krb5-2</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40356 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libgssapi-krb5-2 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32738</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32738 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32739</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32739 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32814</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32814 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32738</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32738 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32739</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32739 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32814</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32814 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32738</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32738 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32739</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32739 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-32814</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-32814 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40355</td>
+          <td>libk5crypto3</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40355 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libk5crypto3 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40356</td>
+          <td>libk5crypto3</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40356 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libk5crypto3 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40355</td>
+          <td>libkrb5-3</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40355 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libkrb5-3 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40356</td>
+          <td>libkrb5-3</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40356 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libkrb5-3 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40355</td>
+          <td>libkrb5support0</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40355 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libkrb5support0 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-40356</td>
+          <td>libkrb5support0</td>
+          <td>1.21.3-5</td>
+          <td>1.21.3-5+deb13u1</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40356 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Upgrade libkrb5support0 from 1.21.3-5 to fixed version 1.21.3-5+deb13u1 or later. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>liblastlog2-2</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for liblastlog2-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>liblastlog2-2</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for liblastlog2-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-34743</td>
+          <td>liblzma5</td>
+          <td>5.8.1-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-34743 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for liblzma5; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>libmount1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libmount1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>libmount1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libmount1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>libsmartcols1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsmartcols1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>libsmartcols1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsmartcols1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>libuuid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libuuid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>libuuid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libuuid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-0990</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-0990 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2025-10911</td>
+          <td>libxslt1.1</td>
+          <td>1.1.35-1.2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-10911 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxslt1.1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>login</td>
+          <td>1:4.16.0-2+really2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>login</td>
+          <td>1:4.16.0-2+really2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>mount</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for mount; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>mount</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for mount; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-5704</td>
+          <td>tar</td>
+          <td>1.35+dfsg-3.1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-5704 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for tar; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-27456</td>
+          <td>util-linux</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27456 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for util-linux; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>19</td>
+          <td>No</td>
+          <td>CVE-2026-3184</td>
+          <td>util-linux</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3184 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for util-linux; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>bsdutils</td>
+          <td>1:2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for bsdutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>bsdutils</td>
+          <td>1:2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for bsdutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2017-18018</td>
+          <td>coreutils</td>
+          <td>9.7-3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2017-18018 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for coreutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-5278</td>
+          <td>coreutils</td>
+          <td>9.7-3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-5278 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for coreutils; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-10966</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-10966 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14017</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14017 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14524</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14524 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14819</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14819 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-15079</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-15079 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>libblkid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libblkid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>libblkid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libblkid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2019-1010024</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010024 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2019-1010025</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010025 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2019-1010024</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010024 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2019-1010025</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2019-1010025 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-10966</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-10966 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14017</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14017 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14524</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14524 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14819</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14819 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-15079</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-15079 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-2236</td>
+          <td>libgcrypt20</td>
+          <td>1.11.0-7</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-2236 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgcrypt20; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26458</td>
+          <td>libgssapi-krb5-2</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26458 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgssapi-krb5-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26461</td>
+          <td>libgssapi-krb5-2</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26461 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgssapi-krb5-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2017-9937</td>
+          <td>libjbig0</td>
+          <td>2.1-6.1+b2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2017-9937 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libjbig0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26458</td>
+          <td>libk5crypto3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26458 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libk5crypto3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26461</td>
+          <td>libk5crypto3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26461 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libk5crypto3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26458</td>
+          <td>libkrb5-3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26458 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5-3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26461</td>
+          <td>libkrb5-3</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26461 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5-3; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26458</td>
+          <td>libkrb5support0</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26458 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5support0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2024-26461</td>
+          <td>libkrb5support0</td>
+          <td>1.21.3-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-26461 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libkrb5support0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>liblastlog2-2</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for liblastlog2-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>liblastlog2-2</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for liblastlog2-2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2017-14159</td>
+          <td>libldap2</td>
+          <td>2.6.10+dfsg-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2017-14159 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libldap2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2020-15719</td>
+          <td>libldap2</td>
+          <td>2.6.10+dfsg-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2020-15719 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libldap2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2026-22185</td>
+          <td>libldap2</td>
+          <td>2.6.10+dfsg-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-22185 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libldap2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>libmount1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libmount1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>libmount1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libmount1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2021-4214</td>
+          <td>libpng16-16t64</td>
+          <td>1.6.48-1+deb13u5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2021-4214 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libpng16-16t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2026-3713</td>
+          <td>libpng16-16t64</td>
+          <td>1.6.48-1+deb13u5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3713 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libpng16-16t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>libsmartcols1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsmartcols1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>libsmartcols1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsmartcols1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2021-45346</td>
+          <td>libsqlite3-0</td>
+          <td>3.46.1-7+deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2021-45346 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsqlite3-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31437</td>
+          <td>libsystemd0</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31437 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsystemd0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31438</td>
+          <td>libsystemd0</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31438 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsystemd0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31439</td>
+          <td>libsystemd0</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31439 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsystemd0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-13151</td>
+          <td>libtasn1-6</td>
+          <td>4.20.0-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-13151 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtasn1-6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2018-10126</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2018-10126 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-1210</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-1210 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-61143</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-61143 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-61145</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-61145 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31437</td>
+          <td>libudev1</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31437 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libudev1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31438</td>
+          <td>libudev1</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31438 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libudev1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2023-31439</td>
+          <td>libudev1</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2023-31439 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libudev1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>libuuid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libuuid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>libuuid1</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libuuid1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2026-1757</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-1757 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2015-9019</td>
+          <td>libxslt1.1</td>
+          <td>1.1.35-1.2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2015-9019 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxslt1.1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>login</td>
+          <td>1:4.16.0-2+really2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>login</td>
+          <td>1:4.16.0-2+really2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>mount</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for mount; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>mount</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for mount; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2022-0563</td>
+          <td>util-linux</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2022-0563 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for util-linux; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>16</td>
+          <td>No</td>
+          <td>CVE-2025-14104</td>
+          <td>util-linux</td>
+          <td>2.41-5</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-14104 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for util-linux; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>13</td>
+          <td>No</td>
+          <td>CVE-2024-38949</td>
+          <td>libde265-0</td>
+          <td>1.0.15-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-38949 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libde265-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>13</td>
+          <td>No</td>
+          <td>CVE-2024-38950</td>
+          <td>libde265-0</td>
+          <td>1.0.15-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-38950 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libde265-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>13</td>
+          <td>No</td>
+          <td>CVE-2026-4367</td>
+          <td>libxpm4</td>
+          <td>1:3.5.17-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-4367 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxpm4; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>13</td>
+          <td>No</td>
+          <td>CVE-2026-27171</td>
+          <td>zlib1g</td>
+          <td>1:1.3.dfsg+really1.3.1-1+b1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-27171 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for zlib1g; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2011-3374</td>
+          <td>apt</td>
+          <td>3.0.3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2011-3374 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for apt; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-15224</td>
+          <td>curl</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-15224 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for curl; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2011-3374</td>
+          <td>libapt-pkg7.0</td>
+          <td>3.0.3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2011-3374 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libapt-pkg7.0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-42250</td>
+          <td>libbz2-1.0</td>
+          <td>1.0.8-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-42250 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libbz2-1.0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2010-4756</td>
+          <td>libc-bin</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2010-4756 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2010-4756</td>
+          <td>libc6</td>
+          <td>2.41-12+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2010-4756 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libc6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-15224</td>
+          <td>libcurl4t64</td>
+          <td>8.14.1-2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-15224 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libcurl4t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-61147</td>
+          <td>libde265-0</td>
+          <td>1.0.15-1+b3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-61147 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libde265-0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-24515</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-24515 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-41080</td>
+          <td>libexpat1</td>
+          <td>2.7.1-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41080 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libexpat1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2011-3389</td>
+          <td>libgnutls30t64</td>
+          <td>3.8.9-3+deb13u4</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2011-3389 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libgnutls30t64; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-3949</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3949 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-41069</td>
+          <td>libheif-plugin-dav1d</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41069 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-dav1d; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-3949</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3949 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-41069</td>
+          <td>libheif-plugin-libde265</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41069 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif-plugin-libde265; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-3949</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-3949 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-41069</td>
+          <td>libheif1</td>
+          <td>1.19.8-1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-41069 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libheif1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2013-4392</td>
+          <td>libsystemd0</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2013-4392 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsystemd0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-40228</td>
+          <td>libsystemd0</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40228 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libsystemd0; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-8534</td>
+          <td>libtiff6</td>
+          <td>4.7.0-3+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-8534 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtiff6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-6141</td>
+          <td>libtinfo6</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-6141 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libtinfo6; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2013-4392</td>
+          <td>libudev1</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2013-4392 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libudev1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-40228</td>
+          <td>libudev1</td>
+          <td>257.13-1~deb13u1</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-40228 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libudev1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-8732</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-8732 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-0989</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-0989 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-0992</td>
+          <td>libxml2</td>
+          <td>2.12.7+dfsg+really2.9.14-2.1+deb13u2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-0992 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxml2; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-11731</td>
+          <td>libxslt1.1</td>
+          <td>1.1.35-1.2+deb13u3</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-11731 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for libxslt1.1; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2007-5686</td>
+          <td>login.defs</td>
+          <td>1:4.17.4-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2007-5686 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login.defs; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2024-56433</td>
+          <td>login.defs</td>
+          <td>1:4.17.4-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-56433 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for login.defs; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-6141</td>
+          <td>ncurses-base</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-6141 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for ncurses-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-6141</td>
+          <td>ncurses-bin</td>
+          <td>6.5+20250216-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-6141 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for ncurses-bin; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2007-5686</td>
+          <td>passwd</td>
+          <td>1:4.17.4-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2007-5686 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for passwd; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2024-56433</td>
+          <td>passwd</td>
+          <td>1:4.17.4-2</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2024-56433 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for passwd; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2011-4116</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2011-4116 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2025-15649</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2025-15649 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-48959</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-48959 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-48961</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-48961 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+        <tr>
+          <td>Low</td>
+          <td>10</td>
+          <td>No</td>
+          <td>CVE-2026-7010</td>
+          <td>perl-base</td>
+          <td>5.40.1-6</td>
+          <td>Unknown</td>
+          <td>trivy</td>
+          <td></td>
+          <td>CVE-2026-7010 was not matched to the local KEV catalog, but it should still be reviewed based on scanner severity and asset context. Check vendor guidance for perl-base; no fixed version was provided by scanner output. Do not attempt exploitation. Validate with safe rescanning after remediation. Recommended priority: Low.</td>
+        </tr>
+        
+    </tbody>
+  </table>
+
+  <div class="safe">
+    <strong>Safe mode:</strong> This report is defensive only. It does not perform exploitation or intrusive testing.
+  </div>
+</body>
+</html>
