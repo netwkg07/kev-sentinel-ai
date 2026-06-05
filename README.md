@@ -194,3 +194,25 @@ docker
 security-automation
 portfolio-project
 ```
+
+## Real Trivy Scan Demo
+
+This repository includes a real Trivy scan against `nginx:latest`.
+
+Demo results:
+
+- Total findings: 231
+- CISA KEV matches: 0
+- Critical findings: 0
+- High findings: 0
+- Reports generated in JSON, CSV, and HTML formats
+
+![KEV Sentinel AI Report](screenshots/kev-sentinel-report.png)
+
+The scan artifacts are stored in:
+
+- `demo-data/real-scans/trivy-nginx-latest.json`
+- `demo-data/real-scans/kev_sentinel_report_nginx.json`
+- `demo-data/real-scans/kev_sentinel_report_nginx.csv`
+- `demo-data/real-scans/kev_sentinel_report_nginx.html`
+
