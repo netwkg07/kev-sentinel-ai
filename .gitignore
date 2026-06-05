@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+reports/*.json
+reports/*.csv
+reports/*.html
+output/*.json
+output/*.csv
+.env
+.DS_Store

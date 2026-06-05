@@ -1,0 +1,16 @@
+risk_scoring:
+  base_score: 10
+  kev_match_bonus: 40
+  critical_cvss_bonus: 20
+  high_cvss_bonus: 12
+  internet_exposed_bonus: 15
+  production_asset_bonus: 10
+  privileged_component_bonus: 10
+  overdue_bonus: 10
+  max_score: 100
+
+severity_bands:
+  critical: 80
+  high: 60
+  medium: 35
+  low: 0

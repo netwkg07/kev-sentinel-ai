@@ -1,0 +1,17 @@
+agent:
+  name: KEV Sentinel AI
+  mode: safe
+  offline_cache: .cache/known_exploited_vulnerabilities.json
+  default_reports_dir: reports
+
+scanner_defaults:
+  preferred_scanners:
+    - trivy
+    - grype
+  allow_exploitation: false
+  safe_mode: true
+
+reports:
+  json: true
+  csv: true
+  html: true

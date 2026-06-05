@@ -1,0 +1,21 @@
+{
+  "asset": "demo-linux-workstation",
+  "owner": "portfolio-lab",
+  "packages": [
+    {
+      "name": "python3",
+      "version": "3.12.x",
+      "type": "deb"
+    },
+    {
+      "name": "docker",
+      "version": "latest",
+      "type": "deb"
+    },
+    {
+      "name": "openssl",
+      "version": "example",
+      "type": "deb"
+    }
+  ]
+}

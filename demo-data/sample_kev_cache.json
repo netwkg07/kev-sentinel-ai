@@ -1,0 +1,52 @@
+{
+  "title": "CISA Known Exploited Vulnerabilities Catalog - demo cache",
+  "catalogVersion": "demo",
+  "dateReleased": "2026-06-05T00:00:00Z",
+  "count": 3,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2021-44228",
+      "vendorProject": "Apache",
+      "product": "Log4j2",
+      "vulnerabilityName": "Apache Log4j2 Remote Code Execution Vulnerability",
+      "dateAdded": "2021-12-10",
+      "shortDescription": "Apache Log4j2 contains a remote code execution vulnerability.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2021-12-24",
+      "knownRansomwareCampaignUse": "Known",
+      "notes": "Demo KEV cache entry for offline portfolio demonstration.",
+      "cwes": [
+        "CWE-20",
+        "CWE-502"
+      ]
+    },
+    {
+      "cveID": "CVE-2021-34527",
+      "vendorProject": "Microsoft",
+      "product": "Windows Print Spooler",
+      "vulnerabilityName": "Microsoft Windows Print Spooler Remote Code Execution Vulnerability",
+      "dateAdded": "2021-11-03",
+      "shortDescription": "Windows Print Spooler contains a remote code execution vulnerability.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2021-11-17",
+      "knownRansomwareCampaignUse": "Known",
+      "notes": "Demo KEV cache entry for offline portfolio demonstration.",
+      "cwes": []
+    },
+    {
+      "cveID": "CVE-2023-34362",
+      "vendorProject": "Progress",
+      "product": "MOVEit Transfer",
+      "vulnerabilityName": "Progress MOVEit Transfer SQL Injection Vulnerability",
+      "dateAdded": "2023-06-02",
+      "shortDescription": "MOVEit Transfer contains a SQL injection vulnerability.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2023-06-23",
+      "knownRansomwareCampaignUse": "Known",
+      "notes": "Demo KEV cache entry for offline portfolio demonstration.",
+      "cwes": [
+        "CWE-89"
+      ]
+    }
+  ]
+}

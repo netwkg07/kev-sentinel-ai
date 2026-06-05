@@ -1,0 +1,58 @@
+{
+  "findings": [
+    {
+      "cve_id": "CVE-2021-44228",
+      "package_name": "log4j-core",
+      "installed_version": "2.14.1",
+      "fixed_version": "2.17.1",
+      "severity": "Critical",
+      "cvss_score": 10.0,
+      "scanner": "demo",
+      "target": "demo-linux-container",
+      "asset_type": "container-image",
+      "internet_exposed": true,
+      "production_asset": true,
+      "privileged_component": false,
+      "source_file": "demo-data/sample_scanner_findings.json",
+      "raw": {
+        "note": "Demo scanner finding"
+      }
+    },
+    {
+      "cve_id": "CVE-2021-34527",
+      "package_name": "print-spooler-service",
+      "installed_version": "legacy",
+      "fixed_version": "vendor patch",
+      "severity": "High",
+      "cvss_score": 8.8,
+      "scanner": "demo",
+      "target": "demo-windows-server",
+      "asset_type": "server",
+      "internet_exposed": false,
+      "production_asset": true,
+      "privileged_component": true,
+      "source_file": "demo-data/sample_scanner_findings.json",
+      "raw": {
+        "note": "Demo scanner finding"
+      }
+    },
+    {
+      "cve_id": "CVE-2024-0001",
+      "package_name": "example-lib",
+      "installed_version": "1.0.0",
+      "fixed_version": "1.0.3",
+      "severity": "Medium",
+      "cvss_score": 5.6,
+      "scanner": "demo",
+      "target": "demo-linux-container",
+      "asset_type": "library",
+      "internet_exposed": false,
+      "production_asset": false,
+      "privileged_component": false,
+      "source_file": "demo-data/sample_scanner_findings.json",
+      "raw": {
+        "note": "Demo non-KEV finding"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Use this file for approved exceptions or false positive tracking.
+# Keep suppressions documented, time-bound, and reviewed.
+suppressions: []
